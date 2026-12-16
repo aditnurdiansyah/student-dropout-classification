@@ -62,7 +62,8 @@ student-dropout-classification/
 │   ├── rf_feature_importance_seed42.csv
 │   └── fig_*.png                       # grafik
 └── report/
-    └── Student_Dropout_Classification_Report.docx
+    ├── student-dropout-classification-report.docx
+    └── student-dropout-classification-report.pdf
 ```
 
 ## Cara menjalankan
