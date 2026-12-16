@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Berkas alat bantu lokal (bukan bagian proyek)
+.github/modernize/
+
+# Catatan: folder results/ sengaja ikut di-commit karena dirujuk README dan laporan.

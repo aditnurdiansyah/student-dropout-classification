@@ -1,0 +1,11 @@
+metric,best_model,other_model,mean_diff,p_value,best_wins,n_seeds
+acc_tuned,Gradient Boosting,Decision Tree,0.036497175141242955,5.02727831589303e-07,10,10
+acc_tuned,Gradient Boosting,K-Nearest Neighbors,0.06282485875706213,3.230965485221831e-08,10,10
+acc_tuned,Gradient Boosting,Logistic Regression,0.01344632768361581,0.0007247324491866302,9,10
+acc_tuned,Gradient Boosting,Random Forest,0.005875706214689258,0.11738544292483342,7,10
+acc_tuned,Gradient Boosting,SVM (RBF),0.014915254237288145,0.0006330417213817535,9,10
+f1macro_tuned,Gradient Boosting,Decision Tree,0.04527775583372149,1.950966140923192e-05,10,10
+f1macro_tuned,Gradient Boosting,K-Nearest Neighbors,0.08212775231687307,4.793325769997544e-09,10,10
+f1macro_tuned,Gradient Boosting,Logistic Regression,0.03357007325550867,2.8584353445217807e-06,10,10
+f1macro_tuned,Gradient Boosting,Random Forest,0.017508526936994173,0.0006463166532589023,10,10
+f1macro_tuned,Gradient Boosting,SVM (RBF),0.02526307171049036,0.00046667011496264,9,10
